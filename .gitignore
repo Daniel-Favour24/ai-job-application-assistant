@@ -1,0 +1,58 @@
+# ---------- LaTeX build artifacts ----------
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+*.run.xml
+*.bcf
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---------- Editor / OS / Claude Code local ----------
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+.claude/settings.local.json
+**/.claude/settings.local.json
+
+# ---------- PERSONAL DATA — never publish ----------
+profile.md
+tracker.md
+job_description.md
+
+# Generated application documents
+resumes/resume.tex
+resumes/resume.pdf
+cover_letters/cover_letter.tex
+cover_letters/cover_letter.pdf
+
+# Personal photo
+resumes/photo/*
+!resumes/photo/.gitkeep
+
+# Stray build artifact
+/template_en.pdf
+
+# References + archives (keep folders, ignore contents)
+references/*
+!references/.gitkeep
+references/extracted/
+resumes/archive/*
+!resumes/archive/.gitkeep
+cover_letters/archive/*
+!cover_letters/archive/.gitkeep
+misc/*
+!misc/.gitkeep
+
+# Personal documents - NEVER publish
+Informations/

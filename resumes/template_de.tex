@@ -1,0 +1,160 @@
+\documentclass[a4paper,9.5pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper, top=1.2cm, bottom=1.2cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage{xcolor,hyperref,enumitem,tabularx,graphicx,tikz}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\definecolor{darkblue}{HTML}{1a1a2e}
+\definecolor{accent}{HTML}{FF9900}
+\definecolor{sidebar}{HTML}{fdf6ee}
+\definecolor{mygray}{HTML}{555555}
+\definecolor{rulecolor}{HTML}{f0c070}
+
+\hypersetup{colorlinks=true,urlcolor=accent}
+
+\newcommand{\cvsection}[1]{\vspace{7pt}{\color{accent}\textbf{\uppercase{#1}}}\\[-5pt]{\color{rulecolor}\rule{\linewidth}{0.7pt}}\vspace{3pt}}
+\newcommand{\cvjob}[3]{\begin{tabularx}{\linewidth}{@{}X r@{}}\textbf{#1}&{\color{mygray}\small #2}\end{tabularx}\\[-3pt]{\color{mygray}\small #3}\par\vspace{3pt}}
+\newcommand{\sbsection}[1]{\vspace{5pt}{\color{accent}\textbf{\uppercase{#1}}}\\[-5pt]{\color{rulecolor}\rule{\linewidth}{0.7pt}}\vspace{2pt}}
+\newcommand{\sbitem}[1]{\small #1\\[2.5pt]}
+\newcommand{\skillitem}[1]{\small\textbullet\ #1\\[2.5pt]}
+\setlist[itemize]{leftmargin=1.2em,itemsep=2pt,parsep=0pt,topsep=2pt,label={\small\textbullet}}
+\newcommand{\circularphoto}[2]{%
+  \begin{tikzpicture}
+    \clip (0,0) circle (#2/2);
+    \node[anchor=center, xshift=-0.0cm, yshift=-0.4cm] at (0,0){%
+      \includegraphics[height=#2, keepaspectratio=false, angle=-90]{#1}};
+  \end{tikzpicture}}
+
+\newlength{\sidebarW}\setlength{\sidebarW}{155pt}
+\newlength{\mainW}\setlength{\mainW}{365pt}
+
+\begin{document}
+
+{\color{darkblue}\LARGE\textbf{Ekane Dielle Daniella}}\\[3pt]
+{\color{accent}\large\textbf{MSc International Business Economics Student}}\\[-4pt]
+{\color{accent}\rule{\textwidth}{1.5pt}}
+\vspace{6pt}
+
+\begin{minipage}[t]{\mainW}
+
+\cvsection{Summary}
+{\small Results-driven MSc International Business Economics student at TU Ilmenau
+with a strong academic record (\textbf{GPA 2.06}, including \textbf{1.0 in Advanced
+Economics} and \textbf{1.7 in International Trade}). Hands-on experience in
+\textbf{data collection and analysis}, \textbf{financial documentation}, and
+\textbf{structured reporting}. Proven ability to build tracking tools, prepare
+performance documents, and collaborate with diverse stakeholders. Eager to
+contribute to Amazon's Finance team through \textbf{financial modelling},
+\textbf{variance analysis}, and \textbf{data-driven business decision support}.}
+
+\cvsection{Relevant Coursework}
+{\small
+\begin{tabularx}{\linewidth}{@{}X X@{}}
+\textbf{Advanced Economics \& Institutions} --- 1.0 &
+\textbf{Organization \& Corporate Governance} --- 1.3 \\[3pt]
+\textbf{International Trade} --- 1.7 &
+\textbf{Scientific Research \& Writing} --- 2.0 \\
+\end{tabularx}
+\par\vspace{2pt}
+{\color{mygray}\small Overall average: \textbf{2.06} --- MSc IBE, TU Ilmenau (Oct 2025 -- Present)}
+}
+
+\cvsection{Work Experience}
+
+\cvjob{Program and Communications Assistant}{2024}{Local Youth Corner Cameroon --- Yaoundé, Cameroon}
+\begin{itemize}
+  \item \textbf{Collected, digitized, and analysed project data} to support
+        M\&E reporting and donor decision-making --- directly comparable to
+        performance metrics tracking in a finance environment.
+  \item Developed \textbf{structured tracking tools, work plans, and reporting
+        documents} for grant applications, ensuring data accuracy and
+        timely information flow to stakeholders.
+  \item Produced \textbf{status reports and decision documents} used by
+        senior partners including the UN Information Centre.
+  \item Managed project budgets and resource allocation across 4 schools
+        and 3 administrators, coordinating activities for \textbf{30+
+        participants}.
+  \item Collaborated cross-functionally to optimise workflows and drive
+        efficiency across the project team.
+\end{itemize}
+
+\vspace{4pt}
+
+\cvjob{Interning Programs Associate}{2021}{Winrock International --- Accra, Ghana}
+\begin{itemize}
+  \item \textbf{Developed key project documents} including scope of work and
+        \textbf{budget plans}, ensuring effective fund allocation and seamless
+        delivery.
+  \item Conducted \textbf{cost-effectiveness analysis} and needs assessment
+        to define targeted areas for technical assistance.
+  \item Coordinated stakeholder engagement across the agricultural sector
+        to evaluate performance and identify efficiency improvements.
+\end{itemize}
+
+\vspace{4pt}
+
+\cvjob{International Students Tutor \& Haus Tutorin --- Volunteering}{Current}{we4you / Studierendenwerk Thüringen --- TU Ilmenau}
+\begin{itemize}
+  \item Co-orchestrated the \textbf{INOVA Ilmenau Career Fair}, managing
+        end-to-end logistics and multi-stakeholder coordination.
+  \item Led multicultural team activities, demonstrating strong
+        \textbf{ownership, initiative}, and cross-cultural communication.
+\end{itemize}
+
+\cvsection{Education}
+
+\cvjob{MSc International Business Economics}{Oct 2025 -- Present}{Technische Universit\"{a}t Ilmenau, Germany}
+
+\cvjob{BA Economics, Geography \& Resource Development}{2018 -- 2022}{University of Ghana, Legon}
+
+\end{minipage}%
+\hspace{14pt}%
+\begin{minipage}[t]{\sidebarW}
+\colorbox{sidebar}{%
+  \begin{minipage}[t]{\dimexpr\sidebarW-2\fboxsep\relax}
+    \vspace{5pt}
+    \begin{center}
+      \circularphoto{image2/1000730753.jpg}{3.5cm}
+    \end{center}
+    \vspace{4pt}
+    \sbsection{Contact}
+    \sbitem{Tel: +49 1575 5928250}
+    \sbitem{Email: daniella.d.ekane@gmail.com}
+    \sbitem{Addr: Max-Planck-Ring 98693 Ilmenau}
+    \sbsection{Languages}
+    \skillitem{English (C1+ -- Fluent)}
+    \skillitem{French (Native)}
+    \skillitem{German (B1 -- improving)}
+    \sbsection{Technical Skills}
+    \skillitem{MS Excel (Pivot, VLOOKUP)}
+    \skillitem{MS PowerPoint}
+    \skillitem{MS Word \& OneNote}
+    \skillitem{Data Analysis \& Modelling}
+    \skillitem{Financial Reporting}
+    \skillitem{Budget Tracking}
+    \skillitem{M\&E Documentation}
+    \skillitem{Research \& Data Collection}
+    \sbsection{Soft Skills}
+    \skillitem{Ownership \& Initiative}
+    \skillitem{Analytical Thinking}
+    \skillitem{Structured \& Detail-Oriented}
+    \skillitem{Fast Learner}
+    \skillitem{Team Collaboration}
+    \skillitem{Cross-Cultural Communication}
+    \skillitem{Proactive \& Reliable}
+    \sbsection{Amazon LPs}
+    \skillitem{Ownership}
+    \skillitem{Learn and Be Curious}
+    \skillitem{Deliver Results}
+    \skillitem{Bias for Action}
+    \skillitem{Dive Deep}
+    \sbsection{References}
+    \sbitem{Available upon request.}
+    \vspace{5pt}
+  \end{minipage}%
+}
+\end{minipage}
+
+\end{document}

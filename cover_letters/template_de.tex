@@ -1,0 +1,139 @@
+% =====================================================================
+%   ANSCHREIBEN — Ekane Dielle Daniella
+%   Werkstudent Finance & Controlling — Rich & Royal / Peter Stupp GmbH
+%   ---------------------------------------------------------------
+%   Kompilieren mit: pdflatex oder XeLaTeX
+%   ---------------------------------------------------------------
+%   LOGO:
+%     - Speichere das Rich & Royal Logo als "richroyal_logo.png"
+%       im gleichen Ordner wie diese .tex-Datei
+%     - Lade es z.B. von: https://www.richandroyal.de/
+%     - Falls kein Logo: Zeile mit \includegraphics auskommentieren
+% =====================================================================
+
+\documentclass[11pt,a4paper]{article}
+
+% ---------- PAKETE ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage[margin=2cm, top=1.2cm, bottom=1.2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx}                % Für Logo
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\usepackage{parskip}                 % Abstand zwischen Absätzen statt Einrückung
+\usepackage[sfdefault]{roboto}       % Moderne Schriftart
+% Alternativ: \renewcommand{\familydefault}{\sfdefault}
+
+% ---------- FARBEN ----------
+\definecolor{primary}{HTML}{6B1F2C}     % Burgunderrot (passend zum CV)
+\definecolor{secondary}{HTML}{2C2C2C}   % Anthrazit
+\definecolor{lightgray}{HTML}{6B6B6B}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary
+}
+
+\setlength{\parskip}{3pt}
+\pagenumbering{gobble}
+
+% ---------- HILFSBEFEHL FÜR FETTUNG IN AKZENTFARBE ----------
+% Verwende \hl{...} um wichtige Begriffe hervorzuheben (Burgunderrot + fett)
+\newcommand{\hl}[1]{\textbf{\textcolor{primary}{#1}}}
+
+% =====================================================================
+%   DOKUMENT BEGINN
+% =====================================================================
+\begin{document}
+
+% ---------- KOPF: ABSENDER (links) ----------
+\begin{flushleft}
+{\footnotesize\color{lightgray}
+Ekane Dielle Daniella \,\textbar\, Max-Planck-Ring 8D, 98693 Ilmenau \,\textbar\, Zweitwohnsitz: Kornwestheim (BW)\\
+\faPhone\ \,+49 1575 5928250 \quad \faEnvelope\ \,\href{mailto:daniella.d.ekane@gmail.com}{daniella.d.ekane@gmail.com}
+}
+\end{flushleft}
+
+\vspace{2pt}
+{\color{primary}\rule{\linewidth}{0.6pt}}
+\vspace{4pt}
+
+% ---------- LOGO RICH & ROYAL ----------
+% OPTION A: Eleganter Text-Platzhalter (Standard — keine Logo-Datei nötig)
+% Wirkt schon professionell. Wenn du das echte Logo einbauen willst:
+%   1. Lade es von www.richandroyal.com (Footer, Rechtsklick → Bild speichern)
+%   2. Speichere es als "richroyal_logo.png" im gleichen Ordner
+%   3. Kommentiere die OPTION A unten aus und OPTION B ein
+\begin{flushleft}
+% --- OPTION A: Text-Logo (aktiv) ---
+{\fontsize{20}{22}\selectfont\color{secondary}\textbf{RICH \& ROYAL}}\\[1pt]
+{\footnotesize\color{primary}\textit{premium womenswear}}
+
+% --- OPTION B: Echtes Logo (auskommentiert; aktivieren falls Datei vorhanden) ---
+% \includegraphics[height=1.4cm]{richroyal_logo.png}
+\end{flushleft}
+
+\vspace{4pt}
+
+% ---------- EMPFÄNGER ----------
+\begin{flushleft}
+\textbf{Peter Stupp Design Mode GmbH}\\
+Frau Tiziana Pellegrino \,\textbar\, People \& Culture\\
+Siemensstr. 6, 71691 Freiberg am Neckar
+\end{flushleft}
+
+% ---------- DATUM ----------
+\vspace{2pt}
+\begin{flushright}
+Kornwestheim, den \today
+\end{flushright}
+
+% ---------- BETREFF ----------
+\vspace{2pt}
+{\large\bfseries\color{secondary}Bewerbung — Ekane Dielle Daniella — Werkstudentin Finance \& Controlling (m/w/d)}\\[2pt]
+{\small\color{lightgray}\textit{Referenz-Nr.: 10001-1002014671-S}}
+
+\vspace{6pt}
+
+% ---------- ANREDE ----------
+Sehr geehrte Frau Pellegrino,
+
+% ---------- HAUPTTEIL ----------
+
+Zahlen erzählen Geschichten — und ich finde es spannend zu verstehen, was diese Geschichten für ein Unternehmen bedeuten. Genau das hat mich zu \hl{Finance \& Controlling} gezogen, und genau deshalb hat mich Ihre Stellenausschreibung sofort begeistert. Die Aufgaben, die Sie beschreiben — \hl{Monats- und Jahresabschlüsse}, \hl{Plan-Ist-Abgleiche} und der Aufbau von \hl{Profitabilitätsübersichten} — entsprechen genau dem, was ich an der Universität bisher theoretisch gelernt habe und worin ich nun in der Praxis Erfahrung sammeln möchte.
+
+Aktuell studiere ich \hl{International Business Economics (MSc)} an der TU Ilmenau mit einem Durchschnitt von \textbf{2{,}05} — darunter eine \textbf{1{,}0} in Advanced Economics \& Institutions und eine \textbf{1{,}3} in Accounting \& Management Control. Diese Noten spiegeln nicht nur Fleiß wider, sondern auch meine ehrliche Freude daran, wirtschaftliche Zusammenhänge analytisch zu durchdringen. Mein bisheriger fachlicher Hintergrund passt sehr gut zu Ihrer Ausschreibung: In meinem Praktikum bei \hl{Local Youth Corner Cameroon} habe ich ein vollständiges Excel-basiertes \hl{Tracking-System für Budgets und Plan-Ist-Abgleiche} über ein zehnmonatiges Programm aufgebaut, monatliche Management-Reports vorbereitet und die Schnittstelle zwischen Programm- und Finanzabteilung koordiniert.
+
+Ehrlich gesagt: Ich habe noch keine langjährige Erfahrung in einem Controlling-Team. Was ich aber mitbringe, ist eine bewährte Fähigkeit, mich \hl{schnell einzuarbeiten}, \hl{strukturiert zu dokumentieren} und unter Termindruck zuverlässig zu liefern. Bei \hl{Uniplast GmbH} in Dettingen habe ich bereits in einem deutschen Industrieumfeld gearbeitet und kenne die Erwartungen an Präzision, Verlässlichkeit und Eigenverantwortung, die hier üblich sind.
+
+Was mich als Mensch ausmacht: Ich bin \hl{detailorientiert, organisiert und verlässlich} — Werte, die ich nicht nur behaupte, sondern auch lebe. Letztes Semester habe ich in fast allen meinen Fächern \hl{Lerngruppen geleitet} und meinen Kommilitoninnen und Kommilitonen bei der Prüfungsvorbereitung geholfen — nicht, weil ich musste, sondern weil ich es gerne tue. Auch als Tutorin für internationale Erstsemester unterstütze ich gerne neue Studierende bei ihrer Integration. Solche Erfahrungen haben mir gezeigt, dass ich gerne \hl{Verantwortung übernehme} und im Team aufblühe.
+
+Praktisch lässt sich vieles unkompliziert lösen: Ich wohne in \hl{Kornwestheim} (Zweitwohnsitz bei meinem Partner) und bin von dort in rund 30 Minuten in Freiberg am Neckar. \hl{Ich bin ab sofort verfügbar} und voll flexibel in der Zeitgestaltung — Englisch C2, Französisch C2, Deutsch \hl{B2} (aktiv verbessernd).
+
+Ich würde mich sehr freuen, Sie in einem persönlichen Gespräch kennenzulernen und Ihnen zu zeigen, dass ich \hl{eine Chance verdiene} — und dass ich diese mit voller Energie nutzen werde.
+
+Vielen Dank für Ihre Zeit und Ihre Überlegung.
+
+% ---------- ABSCHLUSS ----------
+\vspace{4pt}
+
+Mit freundlichen Grüßen\\[14pt]
+
+% ---------- UNTERSCHRIFT (optional) ----------
+% Falls du eine gescannte Unterschrift hast, speichere sie als "unterschrift.png"
+% und kommentiere die nächste Zeile EIN:
+% \includegraphics[height=1.2cm]{unterschrift.png}\\[2pt]
+
+\textbf{Ekane Dielle Daniella}
+
+\vspace{6pt}
+
+% ---------- ANLAGEN ----------
+{\small\color{lightgray}
+\textbf{Anlagen:}~Lebenslauf · Empfehlungsschreiben (TU Ilmenau \& LOYOC) · Notenauszug auf Anfrage
+}
+
+\end{document}
